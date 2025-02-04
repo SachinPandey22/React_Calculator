@@ -11,9 +11,22 @@ function App() {
     operation: null,
   });
 
-  const handleClick = (buttonName) => {
+  /* const handleClick = (buttonName) => {
     setCalcState((prevState) => calculate(prevState, buttonName));
+  }; */
+  const handleClick = (buttonName) => {
+    setCalcState((prevState) => {
+      const result = calculate(prevState, buttonName);
+      // Merge the old state and the result using the React 'spread' syntax
+      // From ChatGPT: 
+        // ...prevState expands all properties (keys and values) of prevState into a new object.
+        // ...result expands all properties of result into that new object. 
+        // If a property in result uses the same key as a property in prevState, 
+        // the result value overrides the prevState value.
+      return { ...prevState, ...result };
+    });
   };
+  
 
   return (
     <div className="component-app">
