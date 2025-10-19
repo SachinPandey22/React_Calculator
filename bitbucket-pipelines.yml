@@ -22,5 +22,7 @@ pipelines:
           - echo $GOOGLE_APPLICATION_CREDENTIALS_JSON > firebase-key.json
           - export GOOGLE_APPLICATION_CREDENTIALS=$PWD/firebase-key.json
           - npm install -g firebase-tools
+          - npm install
+          - npm run build 
           - firebase deploy --project react-calc-project-ab7cc
 
