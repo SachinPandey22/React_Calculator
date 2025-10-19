@@ -1,6 +1,6 @@
 {
-  "name": "cs3398-react-calculator",
-  "homepage": "https://cs3398reactcalculator.firebaseapp.com/",
+  "name": "react-calc-project",
+  "homepage": "https://react-calc-project-ab7cc.firebaseapp.com/",
   "version": "0.1.0",
   "license": "MIT",
   "devDependencies": {
