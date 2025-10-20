@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/react-calc-project-ab7cc.firebaseapp.com/static/css/main.00662564.chunk.css",
+    "main.js": "/react-calc-project-ab7cc.firebaseapp.com/static/js/main.7d6a9f1a.chunk.js",
+    "main.js.map": "/react-calc-project-ab7cc.firebaseapp.com/static/js/main.7d6a9f1a.chunk.js.map",
+    "runtime-main.js": "/react-calc-project-ab7cc.firebaseapp.com/static/js/runtime-main.96efeb85.js",
+    "runtime-main.js.map": "/react-calc-project-ab7cc.firebaseapp.com/static/js/runtime-main.96efeb85.js.map",
+    "static/js/2.51079260.chunk.js": "/react-calc-project-ab7cc.firebaseapp.com/static/js/2.51079260.chunk.js",
+    "static/js/2.51079260.chunk.js.map": "/react-calc-project-ab7cc.firebaseapp.com/static/js/2.51079260.chunk.js.map",
+    "index.html": "/react-calc-project-ab7cc.firebaseapp.com/index.html",
+    "precache-manifest.713648416ee30b7ebccc48f634d60931.js": "/react-calc-project-ab7cc.firebaseapp.com/precache-manifest.713648416ee30b7ebccc48f634d60931.js",
+    "service-worker.js": "/react-calc-project-ab7cc.firebaseapp.com/service-worker.js",
+    "static/css/main.00662564.chunk.css.map": "/react-calc-project-ab7cc.firebaseapp.com/static/css/main.00662564.chunk.css.map",
+    "static/js/2.51079260.chunk.js.LICENSE.txt": "/react-calc-project-ab7cc.firebaseapp.com/static/js/2.51079260.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.96efeb85.js",
+    "static/js/2.51079260.chunk.js",
+    "static/css/main.00662564.chunk.css",
+    "static/js/main.7d6a9f1a.chunk.js"
+  ]
+}

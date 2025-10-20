@@ -37,7 +37,7 @@ lib-cov
 coverage
 
 #buid directory
-build
+#build
 
 # nyc test coverage
 .nyc_output
